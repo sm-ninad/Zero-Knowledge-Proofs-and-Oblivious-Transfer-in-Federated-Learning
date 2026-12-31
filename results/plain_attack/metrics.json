@@ -1,0 +1,194 @@
+{
+  "accuracy": 0.025397405444911383,
+  "precision_macro": 0.005079481088982277,
+  "recall_macro": 0.2,
+  "f1_macro": 0.009907341411261582,
+  "precision_weighted": 0.0006450282033332144,
+  "recall_weighted": 0.025397405444911383,
+  "f1_weighted": 0.0012581038335148546,
+  "per_class_recall": [
+    0.0,
+    1.0,
+    0.0,
+    0.0,
+    0.0
+  ],
+  "per_class_f1": [
+    0.0,
+    0.04953670705630791,
+    0.0,
+    0.0,
+    0.0
+  ],
+  "confusion_matrix": [
+    [
+      0,
+      18118,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      556,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      1448,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      162,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      1608,
+      0,
+      0,
+      0
+    ]
+  ],
+  "overhead": {
+    "prove_s": 0.0,
+    "verify_s": 0.0,
+    "proof_bytes": 0.0,
+    "secagg_s": 0.0,
+    "ot_s": 0.0,
+    "ot_bytes": 0.0,
+    "clipped": 0.0,
+    "round_s": 0.48636848605000293
+  },
+  "honest_submissions": 80,
+  "honest_rejected": 0,
+  "attack_log": [
+    {
+      "round": 1,
+      "attack": "boosted",
+      "rejected": false,
+      "reason": "no check"
+    },
+    {
+      "round": 2,
+      "attack": "over_norm",
+      "rejected": false,
+      "reason": "no check"
+    },
+    {
+      "round": 3,
+      "attack": "tampered",
+      "rejected": false,
+      "reason": "no check"
+    },
+    {
+      "round": 4,
+      "attack": "replayed",
+      "rejected": false,
+      "reason": "no check"
+    },
+    {
+      "round": 5,
+      "attack": "sign_flip",
+      "rejected": false,
+      "reason": "no check"
+    },
+    {
+      "round": 6,
+      "attack": "boosted",
+      "rejected": false,
+      "reason": "no check"
+    },
+    {
+      "round": 7,
+      "attack": "over_norm",
+      "rejected": false,
+      "reason": "no check"
+    },
+    {
+      "round": 8,
+      "attack": "tampered",
+      "rejected": false,
+      "reason": "no check"
+    },
+    {
+      "round": 9,
+      "attack": "replayed",
+      "rejected": false,
+      "reason": "no check"
+    },
+    {
+      "round": 10,
+      "attack": "sign_flip",
+      "rejected": false,
+      "reason": "no check"
+    },
+    {
+      "round": 11,
+      "attack": "boosted",
+      "rejected": false,
+      "reason": "no check"
+    },
+    {
+      "round": 12,
+      "attack": "over_norm",
+      "rejected": false,
+      "reason": "no check"
+    },
+    {
+      "round": 13,
+      "attack": "tampered",
+      "rejected": false,
+      "reason": "no check"
+    },
+    {
+      "round": 14,
+      "attack": "replayed",
+      "rejected": false,
+      "reason": "no check"
+    },
+    {
+      "round": 15,
+      "attack": "sign_flip",
+      "rejected": false,
+      "reason": "no check"
+    },
+    {
+      "round": 16,
+      "attack": "boosted",
+      "rejected": false,
+      "reason": "no check"
+    },
+    {
+      "round": 17,
+      "attack": "over_norm",
+      "rejected": false,
+      "reason": "no check"
+    },
+    {
+      "round": 18,
+      "attack": "tampered",
+      "rejected": false,
+      "reason": "no check"
+    },
+    {
+      "round": 19,
+      "attack": "replayed",
+      "rejected": false,
+      "reason": "no check"
+    },
+    {
+      "round": 20,
+      "attack": "sign_flip",
+      "rejected": false,
+      "reason": "no check"
+    }
+  ]
+}
