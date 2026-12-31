@@ -1,0 +1,16 @@
+phase,test,passed
+ZKP,valid update accepted,True
+ZKP,value above range rejected,True
+ZKP,value below range rejected,True
+ZKP,L2 norm above bound rejected (values in range),True
+ZKP,replayed proof rejected,True
+ZKP,proof from another client rejected,True
+ZKP,tampered commitment rejected,True
+ZKP,tampered response rejected,True
+ZKP,invalid curve point rejected,True
+ZKP,empty proof rejected,True
+SecAgg,masks cancel: result equals the weighted average,True
+SecAgg,altered masked sum detected,True
+OT,receiver gets the chosen item (all choices),True
+OT,sender privacy: other items cannot be opened,True
+OT,"receiver privacy sanity check: guess rate 0.202, chance 0.200",True

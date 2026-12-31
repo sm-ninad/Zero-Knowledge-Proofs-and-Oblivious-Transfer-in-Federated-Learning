@@ -1,0 +1,19 @@
+experiment,attack,submitted,rejected,rejection rate
+plain_attack,boosted,4,0,0.0
+plain_attack,over_norm,4,0,0.0
+plain_attack,tampered,4,0,0.0
+plain_attack,replayed,4,0,0.0
+plain_attack,sign_flip,4,0,0.0
+plain_attack,ALL INVALID (excl. sign_flip),16,0,0.0
+zkp_attack,boosted,4,4,1.0
+zkp_attack,over_norm,4,4,1.0
+zkp_attack,tampered,4,4,1.0
+zkp_attack,replayed,4,4,1.0
+zkp_attack,sign_flip,4,0,0.0
+zkp_attack,ALL INVALID (excl. sign_flip),16,16,1.0
+zkp_ot_attack,boosted,4,4,1.0
+zkp_ot_attack,over_norm,4,4,1.0
+zkp_ot_attack,tampered,4,4,1.0
+zkp_ot_attack,replayed,4,4,1.0
+zkp_ot_attack,sign_flip,4,0,0.0
+zkp_ot_attack,ALL INVALID (excl. sign_flip),16,16,1.0

@@ -1,0 +1,29 @@
+{
+  "data_dir": "/kaggle/input/datasets/shayanfazeli/heartbeat",
+  "out": "results",
+  "experiments": [
+    "plain_clean",
+    "zkp_clean",
+    "zkp_ot_clean",
+    "plain_attack",
+    "zkp_attack",
+    "zkp_ot_attack"
+  ],
+  "split": "noniid",
+  "clients": 5,
+  "rounds": 20,
+  "local_epochs": 1,
+  "batch_size": 128,
+  "lr": 0.001,
+  "alpha": 0.5,
+  "public_frac": 0.1,
+  "pretrain_epochs": 5,
+  "ot_items": 200,
+  "delta": 0.01,
+  "clip": 5.0,
+  "bits": 8,
+  "malicious": 0,
+  "seed": 42,
+  "quick": false,
+  "device": "cpu"
+}
