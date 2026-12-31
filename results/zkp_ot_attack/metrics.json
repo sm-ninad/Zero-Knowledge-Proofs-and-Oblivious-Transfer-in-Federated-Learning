@@ -1,0 +1,194 @@
+{
+  "accuracy": 0.8794080029234423,
+  "precision_macro": 0.6709165763137627,
+  "recall_macro": 0.8358775143686987,
+  "f1_macro": 0.7062731614042668,
+  "precision_weighted": 0.9492694479903891,
+  "recall_weighted": 0.8794080029234423,
+  "f1_weighted": 0.9068706672767823,
+  "per_class_recall": [
+    0.8790153438569378,
+    0.7553956834532374,
+    0.8874309392265194,
+    0.7222222222222222,
+    0.9353233830845771
+  ],
+  "per_class_f1": [
+    0.928765126111678,
+    0.2914642609299098,
+    0.857238158772515,
+    0.49471458773784355,
+    0.9591836734693877
+  ],
+  "confusion_matrix": [
+    [
+      15926,
+      1864,
+      194,
+      119,
+      15
+    ],
+    [
+      108,
+      420,
+      27,
+      1,
+      0
+    ],
+    [
+      56,
+      28,
+      1285,
+      70,
+      9
+    ],
+    [
+      31,
+      1,
+      13,
+      117,
+      0
+    ],
+    [
+      56,
+      13,
+      31,
+      4,
+      1504
+    ]
+  ],
+  "overhead": {
+    "prove_s": 2.3104352645374773,
+    "verify_s": 2.9589038971125037,
+    "proof_bytes": 575456.0,
+    "secagg_s": 0.32677928820003216,
+    "ot_s": 0.01165608241002701,
+    "ot_bytes": 748224.0,
+    "clipped": 0.0,
+    "round_s": 25.576307449599973
+  },
+  "honest_submissions": 80,
+  "honest_rejected": 0,
+  "attack_log": [
+    {
+      "round": 1,
+      "attack": "boosted",
+      "rejected": true,
+      "reason": "range proof failed at value 0"
+    },
+    {
+      "round": 2,
+      "attack": "over_norm",
+      "rejected": true,
+      "reason": "L2 norm bound proof failed"
+    },
+    {
+      "round": 3,
+      "attack": "tampered",
+      "rejected": true,
+      "reason": "range proof failed at value 0"
+    },
+    {
+      "round": 4,
+      "attack": "replayed",
+      "rejected": true,
+      "reason": "range proof failed at value 0"
+    },
+    {
+      "round": 5,
+      "attack": "sign_flip",
+      "rejected": false,
+      "reason": "ok"
+    },
+    {
+      "round": 6,
+      "attack": "boosted",
+      "rejected": true,
+      "reason": "range proof failed at value 0"
+    },
+    {
+      "round": 7,
+      "attack": "over_norm",
+      "rejected": true,
+      "reason": "L2 norm bound proof failed"
+    },
+    {
+      "round": 8,
+      "attack": "tampered",
+      "rejected": true,
+      "reason": "range proof failed at value 0"
+    },
+    {
+      "round": 9,
+      "attack": "replayed",
+      "rejected": true,
+      "reason": "range proof failed at value 0"
+    },
+    {
+      "round": 10,
+      "attack": "sign_flip",
+      "rejected": false,
+      "reason": "ok"
+    },
+    {
+      "round": 11,
+      "attack": "boosted",
+      "rejected": true,
+      "reason": "range proof failed at value 0"
+    },
+    {
+      "round": 12,
+      "attack": "over_norm",
+      "rejected": true,
+      "reason": "L2 norm bound proof failed"
+    },
+    {
+      "round": 13,
+      "attack": "tampered",
+      "rejected": true,
+      "reason": "range proof failed at value 0"
+    },
+    {
+      "round": 14,
+      "attack": "replayed",
+      "rejected": true,
+      "reason": "range proof failed at value 0"
+    },
+    {
+      "round": 15,
+      "attack": "sign_flip",
+      "rejected": false,
+      "reason": "ok"
+    },
+    {
+      "round": 16,
+      "attack": "boosted",
+      "rejected": true,
+      "reason": "range proof failed at value 0"
+    },
+    {
+      "round": 17,
+      "attack": "over_norm",
+      "rejected": true,
+      "reason": "L2 norm bound proof failed"
+    },
+    {
+      "round": 18,
+      "attack": "tampered",
+      "rejected": true,
+      "reason": "range proof failed at value 0"
+    },
+    {
+      "round": 19,
+      "attack": "replayed",
+      "rejected": true,
+      "reason": "range proof failed at value 0"
+    },
+    {
+      "round": 20,
+      "attack": "sign_flip",
+      "rejected": false,
+      "reason": "ok"
+    }
+  ]
+}
